@@ -3653,3 +3653,10 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/ctwo/proprietary/product/etc/CarrierSettings/s90158.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/s90158.pb \
     vendor/motorola/ctwo/proprietary/product/etc/CarrierSettings/s999480.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/s999480.pb \
     vendor/motorola/ctwo/proprietary/product/etc/CarrierSettings/s99999.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/s99999.pb
+
+# CTWO A171SUVH.42-20-1 thermal engine.
+PRODUCT_COPY_FILES += \
+    vendor/motorola/ctwo/proprietary/vendor/etc/init/init_thermal-engine-v2.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init_thermal-engine-v2.rc
+
+PRODUCT_PACKAGES += \
+    thermal-engine-v2
