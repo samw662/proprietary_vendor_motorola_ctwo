@@ -95,8 +95,11 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/ctwo/proprietary/vendor/etc/hdr_tm_config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/hdr_tm_config.xml \
     vendor/motorola/ctwo/proprietary/vendor/etc/init/android.hardware.secure_element-service.qti.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.secure_element-service.qti.rc \
     vendor/motorola/ctwo/proprietary/vendor/etc/init/android.hardware.security.keymint-service.strongbox-thales_ctwo.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.security.keymint-service.strongbox-thales_ctwo.rc \
+    vendor/motorola/ctwo/proprietary/vendor/etc/init/android.hardware.thermal-service.qti_ctwo.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.thermal-service.qti_ctwo.rc \
     vendor/motorola/ctwo/proprietary/vendor/etc/init/android.hardware.weaver-service.thales_ctwo.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.weaver-service.thales_ctwo.rc \
     vendor/motorola/ctwo/proprietary/vendor/etc/init/fingerprint-goodix.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/fingerprint-goodix.rc \
+    vendor/motorola/ctwo/proprietary/vendor/etc/init/init.thermalstatus.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.thermalstatus.rc \
+    vendor/motorola/ctwo/proprietary/vendor/etc/init/init_thermal-engine-v2.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init_thermal-engine-v2.rc \
     vendor/motorola/ctwo/proprietary/vendor/etc/init/nfc-service-st.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/nfc-service-st.rc \
     vendor/motorola/ctwo/proprietary/vendor/etc/libnfc-hal-st-uicc.conf:$(TARGET_COPY_OUT_VENDOR)/etc/libnfc-hal-st-uicc.conf \
     vendor/motorola/ctwo/proprietary/vendor/etc/libnfc-hal-st.conf:$(TARGET_COPY_OUT_VENDOR)/etc/libnfc-hal-st.conf \
@@ -245,6 +248,7 @@ PRODUCT_PACKAGES += \
     com.qti.sensor.mot_s5kjn1 \
     com.qti.sensor.mot_s5kjns \
     com.mot.node.c2d \
+    com.motorola.thermalstatus-V1-ndk_platform \
     ese_weaver_thales \
     android.hardware.bluetooth@1.0-impl-qti \
     android.hardware.bluetooth@1.1-impl-qti \
@@ -293,7 +297,9 @@ PRODUCT_PACKAGES += \
     com.motorola.motosignature \
     moto-core_services \
     moto-settings \
+    android.hardware.thermal-service.qti_ctwo.xml \
     bttpi-saidl.xml \
+    com.motorola.thermalstatus.xml \
     vendor.goodix.hardware.biometrics.fingerprint@2.1-service.xml \
     vendor.qti.hardware.vibrator.service_ctwo.xml \
     STFlashTool \
@@ -303,8 +309,11 @@ PRODUCT_PACKAGES += \
     android.hardware.qorvo.uwb-service \
     android.hardware.secure_element-service.qti \
     android.hardware.security.keymint-service.strongbox-thales_ctwo \
+    android.hardware.thermal-service.qti_ctwo \
     android.hardware.weaver-service.thales \
-    vendor.qti.hardware.vibrator.service_ctwo
+    com.motorola.thermalstatus@service \
+    vendor.qti.hardware.vibrator.service_ctwo \
+    thermal-engine-v2
 PRODUCT_PACKAGES += EuiccPartnerAppSwitchableOverlayCtwo
 
 
