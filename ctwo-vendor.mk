@@ -277,7 +277,6 @@ PRODUCT_PACKAGES += \
     vendor.goodix.hardware.biometrics.fingerprint@2.1_vendor \
     vendor.qti.hardware.btconfigstore@1.0_ctwo \
     vendor.qti.hardware.btconfigstore@2.0_ctwo \
-    vendor.qti.hardware.bttpi-V3-ndk \
     vendor.qti.hardware.fm@1.0 \
     vendor.qti.hardware.vibrator.impl \
     vendor_lib_rfsa_adsp_nlc_so \
