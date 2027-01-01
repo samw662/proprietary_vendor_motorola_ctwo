@@ -9,7 +9,6 @@ PRODUCT_PACKAGES += \
     CarrierConfigOverlay
 
 PRODUCT_COPY_FILES += \
-    vendor/motorola/ctwo/proprietary/odm/etc/aac_richtap.config:$(TARGET_COPY_OUT_ODM)/etc/aac_richtap.config \
     vendor/motorola/ctwo/proprietary/product/etc/default-permissions/default-permissions-com.google.android.euicc.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/default-permissions/default-permissions-com.google.android.euicc.xml \
     vendor/motorola/ctwo/proprietary/product/etc/permissions/com.motorola.camera3.adobe_scan.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/com.motorola.camera3.adobe_scan.xml \
     vendor/motorola/ctwo/proprietary/product/etc/permissions/com.motorola.camera3.content.ai.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/com.motorola.camera3.content.ai.xml \
@@ -253,7 +252,6 @@ PRODUCT_PACKAGES += \
     libGPMTEEC_vendor \
     libGPQeSE \
     libGPTEE_vendor \
-    libaacvibrator \
     libbtnv \
     libextra-thales \
     libgf_hal \
@@ -262,8 +260,6 @@ PRODUCT_PACKAGES += \
     libjc_weaver_transport_ctwo \
     libnativecospatchkernel-thales \
     libnativecosupdateapi-thales \
-    libqtivibratoreffect_ctwo \
-    libqtivibratoreffectoffload_ctwo \
     libsoc_helper \
     libstnfc-auth \
     libstnfc-streset \
@@ -273,13 +269,11 @@ PRODUCT_PACKAGES += \
     sensors.moto \
     sensors.qsh \
     libspeakerbundle \
-    vendor.aac.hardware.richtap.vibrator-V1-ndk_platform \
     vendor.goodix.hardware.biometrics.fingerprint@2.1_vendor \
     vendor.qti.hardware.btconfigstore@1.0_ctwo \
     vendor.qti.hardware.btconfigstore@2.0_ctwo \
     vendor.qti.hardware.bttpi-V3-ndk \
     vendor.qti.hardware.fm@1.0 \
-    vendor.qti.hardware.vibrator.impl \
     vendor_lib_rfsa_adsp_nlc_so \
     MotoSignatureApp \
     MotCamera3AI \
@@ -294,7 +288,6 @@ PRODUCT_PACKAGES += \
     moto-settings \
     bttpi-saidl.xml \
     vendor.goodix.hardware.biometrics.fingerprint@2.1-service.xml \
-    vendor.qti.hardware.vibrator.service_ctwo.xml \
     STFlashTool \
     android.hardware.biometrics.fingerprint-service.goodix \
     android.hardware.bluetooth@1.1-service-qti \
@@ -302,8 +295,7 @@ PRODUCT_PACKAGES += \
     android.hardware.qorvo.uwb-service \
     android.hardware.secure_element-service.qti \
     android.hardware.security.keymint-service.strongbox-thales_ctwo \
-    android.hardware.weaver-service.thales \
-    vendor.qti.hardware.vibrator.service_ctwo
+    android.hardware.weaver-service.thales
 PRODUCT_PACKAGES += EuiccPartnerAppSwitchableOverlayCtwo
 
 
